@@ -1,3 +1,5 @@
-# Research gallery
+# Histology wall
 
-A single pannable and zoomable wall. Images are separate assets, not a flattened contact sheet. The canvas selects full display images as viewers zoom in. To extend it, place a WebP in assets/, append an object to the array in gallery-data.js, and keep the review identifier unique. Set thumb to a small image path (or data URI), src to the display image path, width and height to the display image dimensions, and span to 1 or 2. Existing positions remain stable when appending. The two whole-section web images are reduced-resolution display derivatives; keep the original research mosaics separately. Captions distinguish preliminary registration and segmentation from validated findings.
+The gallery joins 100 microscopy views into a continuous zoomable collage. Each row uses a common height calculated from the source aspect ratios. Rounded device-pixel boundaries keep adjacent tiles flush during pan and zoom. The first view fills the stage; Overview fits the whole collage. Select an image to inspect its caption.
+
+wall-data.js lists the displayed views and their source dimensions. stains/overview.webp contains thumbnails in manifest order, ten per row. On zoom, the viewer loads the corresponding individual WebP. The two whole-section reconstructions use the existing display assets. Raw acquisitions remain in the microscopy archive.
